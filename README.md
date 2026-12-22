@@ -54,13 +54,9 @@ A personal research workbench I built on Pi, tailored for landscape tablets, wit
 
 ## 🌍 Open Source Contributions
 
-**Features:** [Inspect Scout](https://github.com/meridianlabs-ai/inspect_scout/pull/1003) — added text and JSON output for scan results in the CLI.
+**Fixes & Docs:** [ClickHouse](https://github.com/ClickHouse/ClickHouse/pull/140579), [OSWorld](https://github.com/xlang-ai/OSWorld/pull/818), [Inspect Scout](https://github.com/meridianlabs-ai/inspect_scout/pull/996), [E2B](https://github.com/e2b-dev/E2B/pull/1547), [OpenHands Software Agent SDK](https://github.com/OpenHands/software-agent-sdk/pull/4089), [Haystack](https://github.com/deepset-ai/haystack/pull/11967), [Pydantic AI](https://github.com/pydantic/pydantic-ai/pull/6463), [Google Agent Development Kit](https://github.com/google/adk-python/pull/6367), [FastMCP](https://github.com/PrefectHQ/fastmcp), [OpenHands](https://github.com/OpenHands/OpenHands), [A2A](https://github.com/a2aproject/A2A), and [gRPC](https://github.com/grpc/grpc).
 
-**Fixes & Docs:** [ClickHouse](https://github.com/ClickHouse/ClickHouse/pull/140579), [OSWorld](https://github.com/xlang-ai/OSWorld/pull/818), [Inspect Scout](https://github.com/meridianlabs-ai/inspect_scout/pull/996), [E2B](https://github.com/e2b-dev/E2B/pull/1547), [OpenHands Software Agent SDK](https://github.com/OpenHands/software-agent-sdk/pull/4089), [Haystack](https://github.com/deepset-ai/haystack/pull/11967), [Pydantic AI](https://github.com/pydantic/pydantic-ai/pull/6463), [FastMCP](https://github.com/PrefectHQ/fastmcp/pull/4653), [OpenHands](https://github.com/OpenHands/OpenHands/pull/15215), and [A2A](https://github.com/a2aproject/A2A/pull/2056).
-
-**Submitted PRs:** [Harbor](https://github.com/harbor-framework/harbor/pull/4813), [Terminal-Bench](https://github.com/harbor-framework/terminal-bench/pull/3002), [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai/pull/7342), [Google Agent Development Kit](https://github.com/google/adk-python/pull/6367), and [gRPC](https://github.com/grpc/grpc/pull/42970).
-
-I'm looking to contribute features to good open source projects. If you have one, feel free to reach out.
+**Feature & Maintainer:** [Inspect Scout](https://github.com/meridianlabs-ai/inspect_scout/pull/1003). I'm looking to contribute features to good open source projects. If you have one, feel free to reach out.
 
 ## 🏅 Competitions
 
