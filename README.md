@@ -9,7 +9,7 @@
 </div>
 
 <div align="center">
-  <a href="https://hxaxd.github.io/">
+  <a href="https://hxaxd.cn/">
     <img src="https://img.shields.io/badge/Personal%20Website-58A6FF?style=for-the-badge&logo=githubpages&logoColor=white" alt="Personal Website" />
   </a>
   <a href="https://github.com/hxaxd/kochab">
@@ -30,7 +30,7 @@ A minimal reference implementation of the agent-to-data loop, turning agent eval
 
 An integrated phenotyping and breeding-decision platform for northern rice, connecting field observations, remote-sensing imagery, algorithmic analysis, and plot selection.
 
-### [hxaxd-learn](https://github.com/hxaxd/hxaxd-learn)
+### [hxaxd-learn](https://github.com/hxaxd/hxaxd-learn) ([read online](https://learn.hxaxd.cn/))
 
 My computer science notes since my first year of university, organized by knowledge domain and by book.
 
@@ -56,7 +56,7 @@ A personal research workbench I built on Pi, tailored for landscape tablets, wit
 
 **Fixes & Docs** · [ClickHouse](https://github.com/ClickHouse/ClickHouse/pull/140579), [OSWorld](https://github.com/xlang-ai/OSWorld/pull/818), [Inspect Scout](https://github.com/meridianlabs-ai/inspect_scout/pull/996), [E2B](https://github.com/e2b-dev/E2B/pull/1547), [OpenHands Software Agent SDK](https://github.com/OpenHands/software-agent-sdk/pull/4089), [Haystack](https://github.com/deepset-ai/haystack/pull/11967), [Pydantic AI](https://github.com/pydantic/pydantic-ai/pull/6463), [Google Agent Development Kit](https://github.com/google/adk-python/pull/6367), [FastMCP](https://github.com/PrefectHQ/fastmcp), [OpenHands](https://github.com/OpenHands/OpenHands), [A2A](https://github.com/a2aproject/A2A), and [gRPC](https://github.com/grpc/grpc).
 
-**Features** · [Inspect Scout](https://github.com/meridianlabs-ai/inspect_scout/pull/1003) and [OSWorld](https://github.com/xlang-ai/OSWorld/pull/833) ([interactive demo](https://hxaxd.github.io/posts/bus-stop-poster/)).
+**Features** · [Inspect Scout](https://github.com/meridianlabs-ai/inspect_scout/pull/1003) and [OSWorld](https://github.com/xlang-ai/OSWorld/pull/833) ([interactive demo](https://hxaxd.cn/posts/bus-stop-poster/)).
 
 If your open source project is looking for feature contributors or maintainers, feel free to reach out.
 
